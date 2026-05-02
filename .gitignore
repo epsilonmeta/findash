@@ -1,0 +1,41 @@
+# Node
+node_modules/
+**/node_modules/
+
+# Frontend build / lock
+dist/
+build/
+*.log
+package-lock.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Windows user files and backups
+NTUSER.DAT*
+*.TM.blf
+*.regtrans-ms
+
+# Project-specific
+financial-dashboard/frontend/node_modules/
+
+# Ignore large data files
+*.csv
+*.sqlite
+*.db
